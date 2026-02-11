@@ -19,6 +19,8 @@ var webSocketOptions = new WebSocketOptions
 };
 app.UseWebSockets(webSocketOptions);
 
+app.MapGet("/", () => "WebSocket Server is running! Connect to /ws");
+
 app.Map("/ws", async context =>
 {
     if (context.WebSockets.IsWebSocketRequest)

@@ -1,7 +1,7 @@
 ﻿using System.Net.WebSockets;
 using System.Text;
 
-var serverUri = "ws://localhost:5000/ws";
+var serverUri = "ws://localhost:5011/ws";
 if (args.Length > 0)
 {
     serverUri = args[0];
